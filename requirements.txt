@@ -1,0 +1,27 @@
+# --- Build Tools ---
+cmake
+setuptools
+
+# --- Core Face Recognition & Vision ---
+#dlib
+face-recognition
+face-recognition-models
+opencv-python
+numpy
+Pillow
+
+# --- Video Processing & Utilities ---
+moviepy
+imageio
+imageio-ffmpeg
+proglog>=0.1.10
+tqdm
+click
+
+# --- Network & Web (Optional but good to have) ---
+requests
+certifi
+chardet
+idna
+urllib3
+wincertstore
